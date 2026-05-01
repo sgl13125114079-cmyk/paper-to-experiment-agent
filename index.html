@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>论文到实验 Agent｜学生科研助手 Demo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      background: #f7f5ef;
+      color: #222;
+      line-height: 1.7;
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 56px 24px; }
+    .hero {
+      background: #fffefb;
+      border: 1px solid #ded6c6;
+      border-radius: 28px;
+      padding: 40px;
+      box-shadow: 0 18px 40px rgba(0,0,0,.06);
+    }
+    h1 { font-size: 40px; line-height: 1.2; margin: 0 0 14px; }
+    .subtitle { color: #666; font-size: 18px; margin-bottom: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 28px; }
+    .card {
+      background: #fff;
+      border: 1px solid #e3dccf;
+      border-radius: 20px;
+      padding: 22px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 20px; }
+    .flow {
+      margin-top: 28px;
+      background: #262626;
+      color: #fff;
+      border-radius: 22px;
+      padding: 26px;
+      white-space: pre-wrap;
+      overflow-x: auto;
+    }
+    .note {
+      margin-top: 24px;
+      padding: 18px 22px;
+      background: #ebe6d8;
+      border-radius: 18px;
+      color: #333;
+    }
+    .tag {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #222;
+      color: white;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="tag">Student AI / Agent Workflow</div>
+      <h1>论文到实验 Agent</h1>
+      <p class="subtitle">
+        面向学生科研训练的个人 AI 助手：把论文、课程任务或实验要求拆解为可学习、可复现、可记录的执行流程。
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>论文理解</h3>
+          <p>提取研究问题、核心方法、关键公式和实验流程，帮助快速建立整体认知。</p>
+        </div>
+        <div class="card">
+          <h3>实验拆解</h3>
+          <p>生成复现计划，明确数据、代码模块、评价指标和实验步骤。</p>
+        </div>
+        <div class="card">
+          <h3>代码辅助</h3>
+          <p>辅助生成 Python 代码框架，解释报错信息，并给出修改建议。</p>
+        </div>
+        <div class="card">
+          <h3>结果整理</h3>
+          <p>将实验过程、运行结果和个人理解整理为笔记、记录和报告初稿。</p>
+        </div>
+      </div>
+
+      <div class="flow">论文 / 课程任务 / 实验要求
+        ↓
+AI 提取核心问题、方法、公式、实验流程
+        ↓
+生成复现计划：数据、代码模块、评价指标、实验步骤
+        ↓
+辅助编写 Python 代码与调试报错
+        ↓
+人工运行、检查、修改和验证
+        ↓
+输出：学习笔记、实验记录、结果分析、报告初稿</div>
+
+      <div class="note">
+        说明：AI 在该项目中主要承担“科研助教”和“实验协作助手”的角色。最终内容均由学生本人理解、运行、检查、修改和总结。
+      </div>
+    </section>
+  </main>
+</body>
+</html>
